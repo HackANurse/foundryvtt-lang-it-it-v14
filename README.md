@@ -8,7 +8,7 @@ La traduzione originale risale a Foundry 12: alcune stringhe introdotte nelle ve
 
 Dopo la pubblicazione della release `v0.36`, incollare in Foundry il [manifest della release](https://github.com/HackANurse/foundryvtt-lang-it-it-v14/releases/latest/download/module.json). In alternativa, estrarre `translation-core-it.zip` in `Data/modules/`, ottenendo `Data/modules/translation-core-it/`.
 
-Per il sistema dnd5e 6.0.6 usare anche il [fork della traduzione dnd5e](https://github.com/HackANurse/foundryvtt-dnd5e-lang-it-it-v14). La compatibilità di quel fork con dnd5e 6.1.0 non è ancora dichiarata nel suo manifest.
+Per il sistema dnd5e da 6.0.6 a 6.1.0 usare anche il [fork della traduzione dnd5e](https://github.com/HackANurse/foundryvtt-dnd5e-lang-it-it-v14). La compatibilità con dnd5e 6.1.0 è stata confermata con un test.
 
 ## Attribuzione
 
